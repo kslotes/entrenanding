@@ -60,9 +60,11 @@ cd exercises/backend
 
 En Windows, usa `mvnw.cmd` desde PowerShell o `cmd` en lugar de `./mvnw`. En Git Bash, `./mvnw` puede fallar al descargar Maven si toma el `curl` de Windows.
 
-| Ejercicio                       | Ruta                        | Tema                                                         |
-| ------------------------------- | --------------------------- | ------------------------------------------------------------ |
-| Objeto de valor inmutable Money | `java-core/immutable-money` | Objetos de valor, `BigDecimal`, `equals`/`hashCode`, records |
+| Ejercicio                            | Ruta                                | Tema                                                                 |
+| ------------------------------------ | ----------------------------------- | -------------------------------------------------------------------- |
+| Objeto de valor inmutable Money      | `java-core/immutable-money`         | Objetos de valor, `BigDecimal`, `equals`/`hashCode`, records         |
+| Directorio de usuarios con Optional  | `java-core/optional-user-directory` | `Optional`: `ofNullable`, `map`, `flatMap`, `or`, `orElseThrow`      |
+| Configuración por capas con Optional | `java-core/optional-settings`       | `Optional`: `or`, `flatMap`, `filter`, `orElse` frente a `orElseGet` |
 
 Los ejercicios de frontend están en `exercises/frontend` y se ejecutan con Vitest desde la raíz del repositorio:
 
