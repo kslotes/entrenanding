@@ -17,6 +17,8 @@
 
   <modules>
     <module>java-core/immutable-money</module>
+    <module>java-core/optional-user-directory</module>
+    <module>java-core/optional-settings</module>
   </modules>
 
   <properties>
